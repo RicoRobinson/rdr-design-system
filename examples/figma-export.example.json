@@ -1,0 +1,166 @@
+{
+  "status": 200,
+  "error": false,
+  "meta": {
+    "variables": {
+      "VariableID:1:1": {
+        "id": "VariableID:1:1",
+        "name": "primary/50",
+        "description": "Lightest primary color",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": {
+          "1:0": { "r": 0.937, "g": 0.961, "b": 1.0, "a": 1 },
+          "1:1": { "r": 0.090, "g": 0.118, "b": 0.196, "a": 1 },
+          "1:2": { "r": 0.0,   "g": 0.082, "b": 0.122, "a": 1 }
+        },
+        "scopes": ["ALL_FILLS"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:2": {
+        "id": "VariableID:1:2",
+        "name": "primary/500",
+        "description": "Primary brand color",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": {
+          "1:0": { "r": 0.231, "g": 0.510, "b": 0.965, "a": 1 },
+          "1:1": { "r": 0.231, "g": 0.510, "b": 0.965, "a": 1 },
+          "1:2": { "r": 0.102, "g": 0.890, "b": 1.0,   "a": 1 }
+        },
+        "scopes": ["ALL_FILLS"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:3": {
+        "id": "VariableID:1:3",
+        "name": "text/primary",
+        "description": "Primary text color",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": {
+          "1:0": { "r": 0.059, "g": 0.090, "b": 0.122, "a": 1 },
+          "1:1": { "r": 0.973, "g": 0.980, "b": 0.992, "a": 1 },
+          "1:2": { "r": 1.0,   "g": 1.0,   "b": 1.0,   "a": 1 }
+        },
+        "scopes": ["TEXT_FILL"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:4": {
+        "id": "VariableID:1:4",
+        "name": "text/secondary",
+        "description": "Secondary text — uses alias to primary/500 in dark mode",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": {
+          "1:0": { "r": 0.278, "g": 0.337, "b": 0.416, "a": 1 },
+          "1:1": { "type": "VARIABLE_ALIAS", "id": "VariableID:1:5" },
+          "1:2": { "r": 0.8,   "g": 0.8,   "b": 0.8,   "a": 1 }
+        },
+        "scopes": ["TEXT_FILL"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:5": {
+        "id": "VariableID:1:5",
+        "name": "neutral/400",
+        "description": "Neutral slate 400",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": {
+          "1:0": { "r": 0.580, "g": 0.639, "b": 0.722, "a": 1 },
+          "1:1": { "r": 0.580, "g": 0.639, "b": 0.722, "a": 1 },
+          "1:2": { "r": 0.6,   "g": 0.6,   "b": 0.6,   "a": 1 }
+        },
+        "scopes": ["ALL_FILLS"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:2:1": {
+        "id": "VariableID:2:1",
+        "name": "spacing/4",
+        "description": "Base spacing unit (1rem / 16px)",
+        "variableCollectionId": "VariableCollectionId:2:1",
+        "resolvedType": "FLOAT",
+        "valuesByMode": {
+          "2:0": 16
+        },
+        "scopes": ["WIDTH_HEIGHT", "GAP", "ALL_SCOPES"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:2:2": {
+        "id": "VariableID:2:2",
+        "name": "spacing/8",
+        "description": "Double spacing unit (2rem / 32px)",
+        "variableCollectionId": "VariableCollectionId:2:1",
+        "resolvedType": "FLOAT",
+        "valuesByMode": {
+          "2:0": 32
+        },
+        "scopes": ["WIDTH_HEIGHT", "GAP", "ALL_SCOPES"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:3:1": {
+        "id": "VariableID:3:1",
+        "name": "font-size/md",
+        "description": "Base font size",
+        "variableCollectionId": "VariableCollectionId:3:1",
+        "resolvedType": "FLOAT",
+        "valuesByMode": {
+          "3:0": 16
+        },
+        "scopes": ["FONT_SIZE"],
+        "hiddenFromPublishing": false
+      },
+      "VariableID:3:2": {
+        "id": "VariableID:3:2",
+        "name": "font-family/sans",
+        "description": "Sans-serif font stack",
+        "variableCollectionId": "VariableCollectionId:3:1",
+        "resolvedType": "STRING",
+        "valuesByMode": {
+          "3:0": "Inter, ui-sans-serif, system-ui, sans-serif"
+        },
+        "scopes": ["FONT_FAMILY"],
+        "hiddenFromPublishing": false
+      }
+    },
+    "variableCollections": {
+      "VariableCollectionId:1:1": {
+        "id": "VariableCollectionId:1:1",
+        "name": "Color",
+        "key": "color-collection-key",
+        "modes": [
+          { "modeId": "1:0", "name": "Light" },
+          { "modeId": "1:1", "name": "Dark" },
+          { "modeId": "1:2", "name": "High Contrast" }
+        ],
+        "defaultModeId": "1:0",
+        "remote": false,
+        "hiddenFromPublishing": false,
+        "variableIds": ["VariableID:1:1", "VariableID:1:2", "VariableID:1:3", "VariableID:1:4", "VariableID:1:5"]
+      },
+      "VariableCollectionId:2:1": {
+        "id": "VariableCollectionId:2:1",
+        "name": "Spacing",
+        "key": "spacing-collection-key",
+        "modes": [
+          { "modeId": "2:0", "name": "Default" }
+        ],
+        "defaultModeId": "2:0",
+        "remote": false,
+        "hiddenFromPublishing": false,
+        "variableIds": ["VariableID:2:1", "VariableID:2:2"]
+      },
+      "VariableCollectionId:3:1": {
+        "id": "VariableCollectionId:3:1",
+        "name": "Typography",
+        "key": "typography-collection-key",
+        "modes": [
+          { "modeId": "3:0", "name": "Default" }
+        ],
+        "defaultModeId": "3:0",
+        "remote": false,
+        "hiddenFromPublishing": false,
+        "variableIds": ["VariableID:3:1", "VariableID:3:2"]
+      }
+    }
+  }
+}
